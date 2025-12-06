@@ -1,0 +1,16 @@
+# Terraform local directories
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+terraform.tfvars
+*.backup
+
+# AWS credentials or key files
+*.pem
+*.key
+*.zip
+aws/
+
+# Logs or system files
+*.log
+.DS_Store
